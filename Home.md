@@ -11,7 +11,7 @@ This device is a functional replica of the Odroid Go Advance 1.1 with some diffe
 
 ### Where you can get this device from:
 
-# !!!WARNING!!! - Be careful as there may be fake rgb10 units being sold on Amazon and probably on other online sites like eBay.  When in doubt, get it directly from rkconsole. 
+# !!!WARNING!!! - Be careful as there may be fake rgb10 units being sold on Amazon and probably on other online sites like eBay. 
 
 Slow shipping and cheaper price - https://retromimi.com/products/powkiddy-rgb10
 
