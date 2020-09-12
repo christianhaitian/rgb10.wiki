@@ -38,6 +38,6 @@
    -  Insert the SD card back into rgb10 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 ### Download Links
-Mega - 
-Gdrive - 
+Mega - \
+Gdrive - \
 OneDrive - 
