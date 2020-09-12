@@ -1,0 +1,1 @@
+# Click [here](https://github.com/christianhaitian/rk2020/wiki/TheRA-NTFS-Emulators-and-Ports-information) for info
