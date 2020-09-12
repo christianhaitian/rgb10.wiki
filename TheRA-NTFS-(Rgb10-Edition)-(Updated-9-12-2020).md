@@ -1,5 +1,24 @@
 ![](https://github.com/christianhaitian/rgb10/raw/master/rgb10_hotkeys.png)
 
+For Drastic (NDS emulator)
+
+- Minus (-): screen swap between upper and lower DS screens
+- Plus (+): stylus tap
+- Joystick: Move the stylus 
+- Select: Drastic menu
+
+To exit the emulator, do so through the Drastic menu.
+
+For Pico-8
+
+To exit the system, hit the Start button then Option then select Shutdown.
+
+For PPSSPP (PSP emulator)
+
+- R2: PPSSPP Menu
+
+To exit the emulator, do so through the PPSSPP menu or hit Select and Start together to exit the emulator as well.
+
 # TheRA NTFS RE custom rom for rgb10 emulation gaming device
 
 # Disclaimer:
