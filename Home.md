@@ -1,6 +1,6 @@
 # Welcome to the RGB10 wiki
 
-![](https://github.com/christianhaitian/rgb10/raw/master/rgb01_front_right_1000.jpg)
+![](https://github.com/christianhaitian/rgb10/raw/master/rgb01_black_front_right_1000.jpg)
 
 This device is a functional replica of the Odroid Go Advance 1.1 with some differences in the following areas:
 
