@@ -1,3 +1,5 @@
+![](https://github.com/christianhaitian/rgb10/raw/master/rgb10_hotkeys.png)
+
 # TheRA NTFS RE custom rom for rgb10 emulation gaming device
 
 # Disclaimer:
