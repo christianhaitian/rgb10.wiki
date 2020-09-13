@@ -1,4 +1,4 @@
-# Welcome to the RGB10 wiki
+# Welcome to the Powkiddy RGB10 wiki
 
 ![](https://github.com/christianhaitian/rgb10/raw/master/rgb01_black_front_right_1000.jpg)
 
