@@ -19,7 +19,7 @@ For PPSSPP (PSP emulator)
 
 To exit the emulator, do so through the PPSSPP menu or hit Select and Start together to exit the emulator as well.
 
-# TheRA NTFS RE custom rom for rgb10 emulation gaming device
+# TheRA NTFS RE custom rom for the Powkiddy RGB10 emulation gaming device
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rgb10 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the powkiddy-rgb10 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
