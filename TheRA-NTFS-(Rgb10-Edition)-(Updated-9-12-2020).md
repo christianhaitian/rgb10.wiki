@@ -33,7 +33,7 @@ To exit the emulator, do so through the PPSSPP menu or hit Select and Start toge
 -  Stability tweak for RTL8812/RTL8811 and RTL8188 wireless chipsets.  (Disabled USB and wireless chip power saving in the respective drivers which causes wifi drops on this chip.  From my personal testing and use, SSH sessions are much more stable now.)
 -  (Dreamcast) Flycast xtreme core is available and has it's own menu from named Dreamcast xtreme.  Some games run faster on this core.  The regular Flycast core is available as well as some games don't load on the xtreme core.
 -  (Nintendo 64) Default N64 core is Parallel 64.
--  Added Pico-8 support.  Just add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /roms/bios/pico-8 folder and your .png game files to /roms/ports/pico-8 folder then start pico-8 from Ports in emulationstation menu.
+-  Added Pico-8 support.  Just add the contents of your purchased Raspberry Pi Pico-8 zip to /roms/bios/pico-8 folder and your .png game files to /roms/ports/pico-8 folder then start pico-8 from Ports in emulationstation menu.
 - Added support for Quake.  Add add your own pak0.pak and pak1.pak files into the roms/ports/quake/quakepaks folder.
 - Added ability to scroll through rom lists using L1 for page up and R1 for page down in Emulationstation.
 - Updated PPSSPPSDL to allow exiting by hitting select and start buttons together.
@@ -84,6 +84,6 @@ To exit the emulator, do so through the PPSSPP menu or hit Select and Start toge
    -  Insert the SD card back into rgb10 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 ### Download Links
-Mega - \
-Gdrive - \
+Mega - https://mega.nz/file/LVZSnQ4D#FINWI7UwqqHw7VOh9v0RltVMSbCLePqnLMCMADRhhxQ \
+Gdrive - https://drive.google.com/file/d/1pdTn9bWW5OQkr8apGFqaPmeix1DTZUcP/view?usp=sharing \
 OneDrive - 
