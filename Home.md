@@ -6,6 +6,7 @@ This device is a functional replica of the Odroid Go Advance 1.1 with some diffe
 
 * Different case
 * 2 Less function keys
+* No built-in wifi
 * Tempered glass screen protector instead of plastic
 * Smaller battery (2800 mah instead of 3000 mah in OGA)
 * smaller case
