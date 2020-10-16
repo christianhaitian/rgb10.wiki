@@ -17,7 +17,7 @@ For PPSSPP (PSP emulator)
 
 - R2: PPSSPP Menu
 
-To exit the emulator, do so through the PPSSPP menu or hit Select and Start together to exit the emulator as well.
+To exit the emulator, do so through the PPSSPP menu or hit Minus(-) and Start together to exit the emulator as well.
 
 # TheRA NTFS RE custom rom for the Powkiddy RGB10 emulation gaming device
 
