@@ -127,9 +127,9 @@ Jetup for bootlogo fix, suggestions, theme update, testing and feedback
 Tiduscrying for themes, testing and feedback\
 plex for testing and feedback\
 WadaKatsu for testing and feedback\
-Rex for testing and feedback
-TadMSTR for testing and feedback
-RayLancer for bootlogo design, testing and feedback
+Rex for testing and feedback\
+TadMSTR for testing and feedback\
+RayLancer for bootlogo design, testing and feedback \
 silt247 for the Cannonball, Cave Story, Doom 1 and Doom 2 ports package
 
 I may have missed others and will update this area as I become aware.
