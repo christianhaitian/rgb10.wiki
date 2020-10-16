@@ -74,7 +74,6 @@ To exit the emulator, do so through the PPSSPP menu or hit Select and Start toge
 - Fixed Quake shell script
 - Fixed Atari800/Atari5200 bios location
 - Fixed ntfsresize commandline switch which could cause occassional hangup during initial ntfs partition expansion.
-- Addressed occasional retroarch hotkey issue.  (You can use L1+L2+Start+Select) to open menu if the retroarch hotkeys stop working while in game)
 - Fixed some retroarch32 default keymap issues.
 
 # Instructions for loading:
