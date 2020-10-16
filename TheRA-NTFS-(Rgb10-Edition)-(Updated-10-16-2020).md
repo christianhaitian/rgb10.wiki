@@ -50,9 +50,9 @@ To exit the emulator, do so through the PPSSPP menu or hit Minus(-) and Start to
 -  Possibly some other tweaks I can't recall.
 ## V2 Update (10/16/2020)
 - Updated Emulationstation to Emulationstation-FCAMOD by fabricecaruso.  Thanks to sana2dang for volume, brightness, battery and wifi logo for ES top bar.
-  -Allows for core changes per system and per game. See FAQ for more information about this.
-  -Much faster load speed especially with large game libraries.
-  -Supports more themes like EmuElec's carbon theme
+  - Allows for core changes per system and per game. See FAQ for more information about this.
+  - Much faster load speed especially with large game libraries.
+  - Supports more themes like EmuElec's carbon theme
 - Added 5 additional Emulationstation Themes 
   - EmuElec Carbon Theme by shantigilbert, updated for TheRA-NTFS by tiduscrying
   - Switch theme by lilbud, updated for TheRA-NTFS by Jetup
