@@ -48,6 +48,34 @@ To exit the emulator, do so through the PPSSPP menu or hit Select and Start toge
   - ModemManager
   - polkit
 -  Possibly some other tweaks I can't recall.
+## V2 Update (10/16/2020)
+- Updated Emulationstation to Emulationstation-FCAMOD by fabricecaruso.  Thanks to sana2dang for volume, brightness, battery and wifi logo for ES top bar.
+  -Allows for core changes per system and per game. See FAQ for more information about this.
+  -Much faster load speed especially with large game libraries.
+  -Supports more themes like EmuElec's carbon theme
+- Added 5 additional Emulationstation Themes 
+  - EmuElec Carbon Theme by shantigilbert, updated for TheRA-NTFS by tiduscrying
+  - Switch theme by lilbud, updated for TheRA-NTFS by Jetup
+  - SuperRetroBoy theme by Travis Wilson, updated for TheRA-NTFS by tiduscrying
+  - GBZ35 theme by rxbrad, updated for TheRA-NTFS by tiduscrying
+  - Minimal theme by tlayne, updated for TheRA-NTFS by Jetup
+  - dosirak theme, updated for TheRA-NTFS by Jetup
+- Added support for video snaps in Emulationstation
+- Added RGA Scaling option in Retroarch for sharper clear text in some systems like Dreamcast
+  - Available and can be activated in the retroarch menu (Settings-->Video-->RGA Scaling)
+- Kernel modifications for better overall system performance and wifi sleep fix.
+- Added 7z and 7Z as compatible and recognizable extensions for flycast core based emulators in es_systems.cfg (Atomiswave, Naomi, and Dreamcast)
+- Updated Retroarch and PPSSPP exit hotkeys to minus(-) and start button to address occassional issues due to conflict hotkey issues.
+- New boot logos created by RayLancer with help from Jetup
+- RGB10 Only - Boot image changes after each boot
+  - Just load your graphical images into /boot/BMPs folder and they will eventually be shown in one of the boots.  The process is random so it may take awhile for particular images to be shown at boot depending on the number of images are loaded in the directory.  Images must be formated to the standard shown in this link: https://wiki.odroid.com/odroid_go_advance/application_note/bootlogo
+- Added ability to use L1+R1+Start+Select to open the menu and exit the search dialog box with the start button in order to restore the retroarch hotkeys.  See this [link](https://forums.libretro.com/t/rare-hotkey-issue-on-windows-10-retroarch-pc/21311/3) for more info on this rare issue.
+- Added 5 additional ports (Cannonball, Cave Story, Doom 1, Doom 2 and Rick Dangerous)
+- Fixed Quake shell script
+- Fixed Atari800/Atari5200 bios location
+- Fixed ntfsresize commandline switch which could cause occassional hangup during initial ntfs partition expansion.
+- Addressed occasional retroarch hotkey issue.  (You can use L1+L2+Start+Select) to open menu if the retroarch hotkeys stop working while in game)
+- Fixed some retroarch32 default keymap issues.
 
 # Instructions for loading:
 
@@ -83,7 +111,27 @@ To exit the emulator, do so through the PPSSPP menu or hit Select and Start toge
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rgb10 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
+### ATTENTION CURRENT TheRA NTFS RE USERS ###
+You can update your existing distro to TheRA NTFS RE v2 without having to re-image your SD card.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for this online update to complete successfully.  Go to the Options menu, scroll to the bottom and select Update. Follow the directions as shown on the screen. 
+
 ### Download Links
-Mega - https://mega.nz/file/LVZSnQ4D#FINWI7UwqqHw7VOh9v0RltVMSbCLePqnLMCMADRhhxQ \
-Gdrive - https://drive.google.com/file/d/1pdTn9bWW5OQkr8apGFqaPmeix1DTZUcP/view?usp=sharing \
-OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgFiHiY-mu7eul8e?e=FFzgW1
+Mega - https://mega.nz/file/OcBHSCTQ#qoqxPU1nOBApC6VN4Dp3bl5BzYqgmiKmL3m5HHci7PQ \
+Gdrive - https://drive.google.com/file/d/1GvgEKFlM0OIRS720-wnoCteKt_ZI1jse/view?usp=sharing \
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgPbi6Tg1PJIMFVX?e=G6qbci
+
+### Credits and Thanks
+Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
+RadioMan for testing and feedback\
+IggyV for testing and feedback\
+Jetup for bootlogo fix, suggestions, theme update, testing and feedback
+Tiduscrying for themes, testing and feedback\
+plex for testing and feedback\
+WadaKatsu for testing and feedback\
+Rex for testing and feedback
+TadMSTR for testing and feedback
+RayLancer for bootlogo design, testing and feedback
+silt247 for the Cannonball, Cave Story, Doom 1 and Doom 2 ports package
+
+I may have missed others and will update this area as I become aware.
+
+For questions, comments and feedback related to this distro or the RK2020 in general, find us on Discord using this [link](https://discord.com/channels/529983248114122762/713371047847526472)
