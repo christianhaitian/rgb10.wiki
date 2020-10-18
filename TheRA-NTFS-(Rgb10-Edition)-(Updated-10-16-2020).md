@@ -119,7 +119,7 @@ Gdrive - https://drive.google.com/file/d/1GvgEKFlM0OIRS720-wnoCteKt_ZI1jse/view?
 OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgPbi6Tg1PJIMFVX?e=G6qbci
 
 ### Credits and Thanks
-Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
+Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rgb10.**) \
 RadioMan for testing and feedback\
 IggyV for testing and feedback\
 Jetup for bootlogo fix, suggestions, theme update, testing and feedback
