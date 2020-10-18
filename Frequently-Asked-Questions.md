@@ -53,7 +53,16 @@ For PPSSPP (PSP emulator)
 To exit the emulator, do so through the PPSSPP menu.  You can also hit Minus and Start together to exit the emulator as well.
 
 ## Q. How do I change emulator cores in TheRA NTFS?
-### A. Hit the Start button, then hit A on Emulator Settings.  Select the system you'd like to change the emulator core for then hit A.  For emulator, select either retroarch or retroarch32.  For core, select your preferred core.  To change the emulator core per game, highlight the game then hit select then hit A on Edit This Game's Metadata then go to Emulator and select retroarch or retroarch32 then go to core and select preferred core.  Then save the selection.
+### A. Do the following:
+For an entire system library:
+ - Hit the **Start button**, then hit A on **Emulator Settings**. 
+- Select the system you'd like to change the emulator core for then hit A.  
+- For emulator, select either retroarch or retroarch32.  For core, select your preferred core.
+
+Per game:
+- Highlight the game then hit the **Select button** then hit A.  
+- Go to **Edit This Game's Metadata** then go to Emulator and select retroarch or retroarch32 then go to core and select preferred core.  
+- Then save the selection.
 
 ## Q. How do i scrape roms using screenscraper in TheRA NTFS?
 ### A. You'll need a screenscraper.fr account.  You can register for a free account at https://www.screenscraper.fr/.  Once you've completed that, enter your username and password that you created at the website in the screenscraper es menu then scrape away!  Note that if you pay for extra threads, it will increase the speed of scraping.  This is useful if you have a large rom collection.
