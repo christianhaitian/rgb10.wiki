@@ -10,6 +10,7 @@
 8. [I can't seem to insert coins in some MAME games.  How do I fix this?](https://github.com/christianhaitian/rgb10/wiki/Frequently-Asked-Questions#q-i-cant-seem-to-insert-coins-in-some-mame-and-cps-games--how-do-i-fix-this)
 9. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rgb10/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 10. [My unit doesn't seem to boot from the SD card anymore.  What could be the issue?](https://github.com/christianhaitian/rgb10/wiki/Frequently-Asked-Questions#q-my-unit-doesnt-seem-to-boot-from-the-sd-card-anymore--what-could-be-the-issue)
+11. [How can I access a terminal physically on TheRA-NTFS]()
 
 ## Q. How do I SSH into TheRA NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
@@ -91,3 +92,13 @@ Per game:
    * It could be that you're unit's battery is low on charge and you need to charge it.  Make sure you let it completely charge.  
    * It could be that the unit's battery is bad.  The included stock battery is of low quality and doesn't maintain battery life consistently among sold units.  
    * It could be that your unit has suffered a component failure failure.  At this point, you'll need to contact rkconsole.com for the original seller you purchased the unit from for further assistance for a replacement or refund if available.
+
+## Q. How can I access a terminal physically on TheRA-NTFS
+### A. Do the following:
+
+   *  With your wifi dongle plugged in and connected to wifi, ensure TheRA-NTFS is up to date by going to the Options menu and selecting Update.
+   *  Plug in your usb keyboard.  The wifi dongle can be removed at this point if you're not using a usb hub.
+   *  Exit EmulationStation by hitting Start, then Quit, then Quit Emulationstation.
+   *  On your connected usb keyboard, hit alt-f2.
+   *  You should now have a terminal login screen appear on the screen.  User: odroid Password: odroid
+   *  If you'd like to go back to EmulationStation without restarting, do the following: `sudo systemctl restart emulationstation`
