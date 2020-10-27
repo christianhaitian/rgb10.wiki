@@ -34,7 +34,7 @@
 ## Q. What are the global event keys and emulator event keys in TheRA NTFS?
 ### A. ![](https://github.com/christianhaitian/rgb10/blob/master/rgb10_hotkeys.png?raw=true)  
 
-For Drastic (NDS emulator)
+**For Drastic (NDS emulator)**
 
 - L2: screen swap between upper and lower DS screens
 - R2: stylus tap
@@ -43,15 +43,23 @@ For Drastic (NDS emulator)
 
 To exit the emulator, do so through the Drastic menu.
 
-For Pico-8
+**For Pico-8**
 
 To exit the system, hit the Start button then Option then select Shutdown.
 
-For PPSSPP (PSP emulator)
+**For PPSSPP (PSP emulator)**
 
 - R2: PPSSPP Menu
 
 To exit the emulator, do so through the PPSSPP menu.  You can also hit Minus and Start together to exit the emulator as well.
+
+**For Mupen64plus standalone emulator**
+
+![](https://github.com/christianhaitian/rgb10/blob/master/rk2020_mupen64plus_standalone_keys.png?raw=true)  
+
+- Minus+Start: Exit Emulator
+- Minus+R1: Save State
+- Minus+L1: Load State
 
 ## Q. How do I change emulator cores in TheRA NTFS?
 ### A. Do the following:
