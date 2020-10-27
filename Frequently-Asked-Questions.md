@@ -55,7 +55,7 @@ To exit the emulator, do so through the PPSSPP menu.  You can also hit Minus and
 
 **For Mupen64plus standalone emulator**
 
-![](https://github.com/christianhaitian/rgb10/blob/master/rk2020_mupen64plus_standalone_keys.png?raw=true)  
+![](https://github.com/christianhaitian/rgb10/raw/master/rgb10_black_Mupen64plus_keys.png)  
 
 - Minus+Start: Exit Emulator
 - Minus+R1: Save State
