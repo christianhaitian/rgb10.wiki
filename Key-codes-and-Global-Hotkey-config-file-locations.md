@@ -23,7 +23,7 @@
 * TheRA = /usr/local/bin/oga_events.py (Modify f3 = 706 to your preferred key code as listed above)
 * EmuElec = /storage/.config/emuelec/scripts/oga_events.py (Modify f5 = 708 to your preferred key code as listed above)
 
-# Useful for Mupen64plus key reassignment in TheRA-NTFS (/opt/mupen64plus/InputAutoCfg.ini) in the odroidgo2_joypad section
+# Useful for Mupen64plus key reassignment in TheRA-NTFS (/opt/mupen64plus/InputAutoCfg.ini) in the odroidgo2_joypad section and modifying joystick events (ex. Quit emulator and save state hotkeys) in /home/odroid/.config/mupen64plus.cfg
 
 * DPAD LEFT = 10
 * DPAD RIGHT = 11
