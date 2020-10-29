@@ -97,6 +97,7 @@ To exit the emulator, do so through the PPSSPP menu or hit Minus(-) and Start to
    -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rgb10 and power it on if you removed it to load your roms or reboot you device and enjoy!
+   -  (**Tip**) There are additional updates that are made available.  You can apply them by going to the options menu and clicking on Update.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for these online updates to complete successfully when available.
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
    -  Download the image from from one of the links at bottom of this page.         
@@ -109,6 +110,7 @@ To exit the emulator, do so through the PPSSPP menu or hit Minus(-) and Start to
    -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rgb10 and power it on if you removed it to load your roms or reboot you device and enjoy!
+   -  (**Tip**) There are additional updates that are made available.  You can apply them by going to the options menu and clicking on Update.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for these online updates to complete successfully when available.
 
 ### ATTENTION CURRENT TheRA NTFS RE USERS ###
 You can update your existing distro to TheRA NTFS RE v2 without having to re-image your SD card.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for this online update to complete successfully.  Go to the Options menu, scroll to the bottom and select Update. Follow the directions as shown on the screen. 
