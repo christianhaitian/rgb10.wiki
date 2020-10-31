@@ -60,6 +60,7 @@ To exit the emulator, do so through the PPSSPP menu.  You can also hit Minus and
 - Minus+Start: Exit Emulator
 - Minus+R1: Save State
 - Minus+L1: Load State
+- Minus+A: Pause/Unpause Emulator
 
 ## Q. How do I change emulator cores in TheRA NTFS?
 ### A. Do the following:
