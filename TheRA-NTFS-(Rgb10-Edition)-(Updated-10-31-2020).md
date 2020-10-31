@@ -155,7 +155,7 @@ You can update your existing distro to TheRA NTFS RE v2.1 without having to re-i
 ### Download Links
 Mega - (Coming Soon) \
 Gdrive - https://drive.google.com/file/d/1mvPuXPzuxOaJUhKX5J8znaLOZmfKbjJ3/view?usp=sharing \
-OneDrive - (Coming Soon)
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgT88hj_Z1INel2G?e=UyeJYg
 
 ### Credits and Thanks
 Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rgb10.**) \
