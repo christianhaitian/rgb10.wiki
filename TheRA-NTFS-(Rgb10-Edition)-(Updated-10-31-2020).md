@@ -153,7 +153,7 @@ To exit the emulator, do so through the PPSSPP menu or hit Minus(-) and Start to
 You can update your existing distro to TheRA NTFS RE v2.1 without having to re-image your SD card.  JUST BE AWARE THAT YOUR EASYROMS PARTITION WILL REMAIN NTFS IF YOU UPDATE USING THIS METHOD.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for this online update to complete successfully.  Go to the Options menu, scroll to the bottom and select Update. Follow the directions as shown on the screen. 
 
 ### Download Links
-Mega - (Coming Soon) \
+Mega - https://mega.nz/file/vJoRDKaC#ZA1rHwNBzswfnmMmChbqXWfLHIcm4aRo4L_HETrpUZE \
 Gdrive - https://drive.google.com/file/d/1mvPuXPzuxOaJUhKX5J8znaLOZmfKbjJ3/view?usp=sharing \
 OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgT88hj_Z1INel2G?e=UyeJYg
 
