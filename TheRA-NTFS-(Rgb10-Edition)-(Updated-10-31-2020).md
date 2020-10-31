@@ -19,6 +19,15 @@ For PPSSPP (PSP emulator)
 
 To exit the emulator, do so through the PPSSPP menu or hit Minus(-) and Start together to exit the emulator as well.
 
+**For Mupen64plus standalone emulator**
+
+![](https://github.com/christianhaitian/rgb10/raw/master/rgb10_black_Mupen64plus_keys.png)  
+
+- Minus+Start: Exit Emulator
+- Minus+R1: Save State
+- Minus+L1: Load State
+- Minus+A: Pause/Unpause Emulator
+
 # TheRA NTFS RE custom rom for the Powkiddy RGB10 emulation gaming device
 
 # Disclaimer:
