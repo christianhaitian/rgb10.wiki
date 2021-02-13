@@ -1,3 +1,5 @@
+# This distribution is now deprecated as it's been replaced by ArkOS.  Go [here](https://github.com/christianhaitian/arkos/wiki) for more information
+
 ![](https://github.com/christianhaitian/rgb10/raw/master/rgb10_hotkeys.png)
 
 For Drastic (NDS emulator)
